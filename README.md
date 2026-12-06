@@ -187,3 +187,82 @@ C. Fully automated with an audit trail
 Correct Answer: C. Fully automated with an audit trail
 
 
+
+When you pair Q16 and Q88, the exam is testing whether you can trace a behavioral/formatting bug back to instruction design rather than blaming external plumbing or model capability first.
+Same diagnostic clue: Neither symptom points to an external breakdown:
+
+Q16
+For each observed production symptom, select the layer to investigate first. Options may be used more than once. Symptom: The assistant returns a friendly apology instead of calling the lookup it was given, and the logs show no call was attempted
+
+A. Prompt and instructions
+
+B. Model capability fit
+
+C. Tool integration
+
+D. Retrieval and indexing
+
+Correct Answer: A. Prompt and instructions
+
+
+
+Q60
+For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: The agent reports that a record was updated, but the record is unchanged
+
+A. Session traces for the affected requests
+
+B. Tool and integration logs
+
+C. The evaluation suite and its baseline
+
+D. Configuration and version history
+
+Correct Answer: B. Tool and integration logs
+
+Q62
+For each observed weakness in a deployed solution, select the stage of the end-to-end architecture that is missing or underspecified. Options may be used more than once. Weakness: Nobody can say whether the system's classifications have improved or worsened since launch
+
+A. Output contract
+
+B. Input handling
+
+C. Processing
+
+D. Feedback loop
+
+Correct Answer: D. Feedback loop
+
+Q79
+For each observed weakness in a deployed solution, select the stage of the end-to-end architecture that is missing or underspecified. Options may be used more than once. Weakness: Corrections that reviewers make to the model's drafts are saved to the record and never used again
+
+A. Output contract
+
+B. Feedback loop
+
+C. Processing
+
+D. Input handling
+
+Correct Answer: B. Feedback loop
+
+
+
+When you pair Q16 and Q88, the exam is testing whether you can trace a behavioral/formatting bug back to instruction design rather than blaming external plumbing or model capability first.
+Same diagnostic clue: Neither symptom points to an external breakdown:
+
+Q88
+For each observed production symptom, select the layer to investigate first. Options may be used more than once. Symptom: Output ignores the required section order that is stated twice in different words in the same instructions
+
+A. Retrieval and indexing
+
+B. Model capability fit
+
+C. Prompt and instructions
+
+D. Tool integration
+
+Correct Answer: C. Prompt and instructions
+
+
+
+
