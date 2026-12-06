@@ -25,3 +25,165 @@ C. Move the complete tool list into the system prompt so it occupies a stable, c
 D. Set tool_choice to force a tool call on every turn so the agent always commits instead of answering from stale context
 
 Correct Answer: A. Consolidate overlapping tools and rewrite each description to state precisely when it should be invoked; B. Adopt the tool search tool and mark rarely used tools for deferred loading, so schemas enter context only when relevant
+
+
+
+Q76
+A high-volume application has a large, mostly static prompt and rising per-request costs. Which TWO techniques most directly reduce per-request cost while preserving capability?
+
+A. [Cut off at top of screenshot]
+
+B. Increase maximum output tokens to reduce the number of follow-up requests users need
+
+C. Load specialised instructions on demand (modular prompts or Skills) instead of including everything in every request
+
+D. Relocate all the static content from the system prompt into the user message instead
+
+E. Structure the prompt so the static prefix is cacheable, and enable prompt caching on it
+
+Correct Answer: C. Load specialised instructions on demand (modular prompts or Skills) instead of including everything in every request; E. Structure the prompt so the static prefix is cacheable, and enable prompt caching on it
+
+
+Q87
+A team is choosing which model tier to use for a new document-classification service. Which TWO factors should carry the most weight?
+
+A. The largest context window available in the family, so the design is never constrained later
+
+B. The latency and cost envelope the use case imposes, and whether each tier fits inside it at expected volume
+
+C. Measured accuracy of each candidate tier on a representative labelled sample of this task
+
+D. The tier the provider's documentation lists first in its model overview
+
+E. Which tier was released most recently, since newer releases generally [cut off at bottom]
+
+Correct Answer: B. The latency and cost envelope the use case imposes, and whether each tier fits inside it at expected volume; C. Measured accuracy of each candidate tier on a representative labelled sample of this task
+
+
+Q105
+For each workload, select the model tier that is the most defensible starting point. Options may be used more than once. Workload: Summarising a meeting transcript into a CRM note, with the account record supplied as context
+
+A. Mid, balanced tier
+
+B. Fastest, lowest-cost tier
+
+C. Most capable tier
+
+Correct Answer: A. Mid, balanced tier
+
+
+Q20
+An architect is weighing progressive discovery (loading tools and context on demand) against a monolithic strategy (everything in context up front). Which TWO situations most strongly favour progressive discovery?
+
+A. The solution uses three tools, and all three are needed on essentially every single request
+
+B. Requests must complete within a single model invocation with no intermediate steps allowed
+
+C. The solution has a large catalogue of tools and reference material, of which only a small subset is relevant to any single request
+
+D. The context budget is constrained, and stuffing everything up front measurably degrades response quality
+
+Correct Answer: C. The solution has a large catalogue of tools and reference material, of which only a small subset is relevant to any single request; D. The context budget is constrained, and stuffing everything up front measurably degrades response quality
+
+
+Q37
+For each retrieval need, select the strategy that best matches the data shape and query pattern. Options may be used more than once. Retrieval need: Finding clauses that mean the same thing as a supplied paragraph, regardless of the wording used
+
+A. Hybrid semantic and lexical
+
+B. Lexical/exact-match search
+
+C. Structured query over metadata
+
+D. Semantic vector search
+
+Correct Answer: D. Semantic vector search
+
+
+
+Q38
+A RAG assistant gives a confident, specific answer that is factually wrong. To determine whether this is a retrieval failure or a generation failure, what should be inspected first?
+
+A. The pinned model version in the API call, in case a silent version change altered behavior
+
+B. The system prompt, checking whether it instructs the model to answer only from provided context
+
+C. The reasoning effort configured for the endpoint, since a lower setting can make the model commit before checking its evidence
+
+D. The retrieved chunks for that request: did the correct information actually reach the model's context?
+
+Correct Answer: D. The retrieved chunks for that request: did the correct information actually reach the model's context?
+
+
+
+Q46
+A team defends loading its entire 40-tool catalogue and full reference material into every request, arguing that the model "can just ignore what it does not need". Which TWO consequences most directly contradict that argument?
+
+A. Providers reject requests whose tool list exceeds a small fixed maximum, so the design will stop working as the catalogue grows
+
+B. Every request pays for the whole catalogue, so cost scales with the catalogue rather than with what the request uses
+
+C. Irrelevant tools and text compete for attention with relevant ones, measurably degrading selection and answer quality
+
+D. Loading many tools prevents the use of prompt caching, because tool definitions are never cacheable
+
+Correct Answer: B. Every request pays for the whole catalogue, so cost scales with the catalogue rather than with what the request uses; C. Irrelevant tools and text compete for attention with relevant ones, measurably degrading selection and answer quality
+
+
+Q55 (includes Q56 split-view)
+An architect is reviewing a system prompt that produces inconsistent behaviour. Which TWO practices are most likely to improve instruction adherence?
+
+A. Organise the prompt into clearly delimited sections, with explicit priority stated for conflicting rules
+
+B. Remove all structure so the prompt reads as natural, flowing prose the model can absorb
+
+C. Raise the model's reasoning effort so it deliberates longer over instructions that could be read more than one way
+
+D. Place the most critical rules in the middle of the prompt where the model spends the most attention
+
+E. Include concrete examples of correct handling for the specific cases the model gets wrong
+
+Correct Answer: A. Organise the prompt into clearly delimited sections, with explicit priority stated for conflicting rules; E. Include concrete examples of correct handling for the specific cases the model gets wrong
+
+
+
+A report generator must follow a precise house style: fixed section order, defined heading names, and tables in a specific layout. Careful written instructions produce output that is close but inconsistent. What is the most effective next refinement?
+
+A. Add one or two few-shot examples showing complete, correctly formatted reports end to end
+
+B. Increase the maximum output tokens so the model has enough room to follow the full format
+
+C. Restate the style rules a second time at the end of the prompt so they are the last thing the model reads
+
+D. Split the report into separate requests, one per section, and concatenate the section outputs
+
+Correct Answer: A. Add one or two few-shot examples showing complete, correctly formatted reports end to end
+
+
+
+Q85
+An assistant answers questions over a 180,000-token collection of engineering standards by placing the entire collection in context on every request. Answers citing material from the middle of the collection are noticeably less reliable, and cost per request is high. Which strategy best addresses both problems?
+
+A. Instruct the model to read the collection twice before composing its final answer
+
+B. Move the user's question up to the very top of the prompt, positioned above the full document collection
+
+C. Compress the collection by stripping all headings, whitespace, and repeated boilerplate
+
+D. Retrieve only the sections relevant to each question and include those instead of the full collection
+
+Correct Answer: D. Retrieve only the sections relevant to each question and include those instead of the full collection
+
+
+Q28
+For each agent capability, select the oversight model that fits the stakes. Options may be used more than once. Capability: Drafting an internal meeting summary and attaching it to the calendar entry
+
+A. Human approval before the action
+
+B. Human monitoring after the action, with the ability to intervene
+
+C. Fully automated with an audit trail
+
+Correct Answer: C. Fully automated with an audit trail
+
+
