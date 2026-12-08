@@ -118,7 +118,7 @@ What is a key benefit of passing structured outputs (such as JSON matching a sch
 
 ## Question 45
 
-When a model skips requirements or gives shallow analysis in a massive all-in-one prompt, what architectural adjustment often helps most?
+**When a model skips requirements or gives shallow analysis in a massive all-in-one prompt**, what architectural adjustment often helps most?
 
 * **A.** Decomposing the work into focused subtasks/stages with structured handoffs rather than cramming everything into one overloaded prompt
 
