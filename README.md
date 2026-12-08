@@ -264,5 +264,19 @@ D. Tool integration
 Correct Answer: C. Prompt and instructions
 
 
+Question 31
+Which factor strongly argues against using an LLM for a task?
+
+A. Exact deterministic calculation is already solved reliably, or zero-error action is required without a practical verification mechanism
+
+B. Inputs contain unstructured text needing summarization or extraction
+
+C. Natural-language synthesis over varied inputs is needed
+
+D. The system has logs
+
+Correct Answer: A. Exact deterministic calculation is already solved reliably, or zero-error action is required without a practical verification mechanism
+
+
 
 
