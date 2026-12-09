@@ -316,7 +316,48 @@ D. The guardrail and safety trip rate in each arm
 
 E. The total number of requests served across both arms
 
-Correct Answer: B. The rate at which conversations escalate to a human agent; D. The guardrail and safety trip rate in each arm
+Correct Answer: B. The rate at which conversations escalate to a human agent; D. The guardrail and safety trip rate in each arm.
+
+
+Question 15
+In production observability for an LLM/agent system, which combination of telemetry is most valuable for diagnosing issues and tracking cost?
+
+A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
+
+B. Only screen resolutions of end users
+
+C. Only total lines of comments in old repositories
+
+D. Disabling all logs in production
+
+Correct Answer: A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
+
+Question 22
+Why is relying on dashboards alone without alerts/SLOs risky for detecting production degradations?
+
+A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
+
+B. Dashboards prevent servers from running
+
+C. Alerts make logs unreadable
+
+D. SLOs delete historical metrics
+
+Correct Answer: A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
+
+
+Question 6
+A team notices that an assistant's accuracy dropped sharply after a non-code change. What should be inspected first?
+
+A. Configuration, prompt, model, or tool/version history and recent changes ======================= **HISTORY (CPMT- Configuration, Prompt, Model, Tool) & RECENT CHANGES.**
+
+B. Office monitor brightness settings
+
+C. Unrelated marketing campaign schedules
+
+D. Browser extension lists on developer laptops
+
+Correct Answer: A. Configuration, prompt, model, or tool/version history and recent changes
 
 
 
