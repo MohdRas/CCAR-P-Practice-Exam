@@ -319,6 +319,21 @@ E. The total number of requests served across both arms
 Correct Answer: B. The rate at which conversations escalate to a human agent; D. The guardrail and safety trip rate in each arm.
 
 
+Rule: No trace ID propagation = no debuggable agent. This is the backbone.
+
+
+
+              3. Stop Reasons
+              What it is: Why the model stopped generating. Standard values:
+              Stop reason	        Meaning	                          Implication
+              end_turn	          Model finished naturally	        ✅ Healthy
+              max_tokens	        Hit output limit	                ⚠️ Truncation — answer incomplete
+              tool_use	          Model wants to call a tool	      Expected in agent loops; excessive = loop
+              stop_sequence	      Hit a configured stop string	    Check if intended
+              refusal	            Model declined	                  Safety event; check guardrail correctness
+              pause_turn	        Long-running tool flow paused	    Agentic control-flow signal
+
+
 Question 15
 In production observability for an LLM/agent system, which combination of telemetry is most valuable for diagnosing issues and tracking cost?
 
@@ -358,6 +373,166 @@ C. Unrelated marketing campaign schedules
 D. Browser extension lists on developer laptops
 
 Correct Answer: A. Configuration, prompt, model, or tool/version history and recent changes
+
+
+Question 34
+Why should a team track stop reasons (such as end turn, tool use, or max tokens reached) in call telemetry?
+
+A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
+
+B. Stop reasons determine the price of electricity in data centers
+
+C. Stop reasons replace all error handling
+
+D. Stop reasons are only useful during initial brainstorming
+
+Correct Answer: A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
+
+
+Question 6
+A team notices that an assistant's accuracy dropped sharply after a non-code change. What should be inspected first?
+
+A. Configuration, prompt, model, or tool/version history and recent changes ======================= HISTORY (CPMT- Configuration, Prompt, Model, Tool) & RECENT CHANGES.
+
+B. Office monitor brightness settings
+
+C. Unrelated marketing campaign schedules
+
+D. Browser extension lists on developer laptops
+
+Correct Answer: A. Configuration, prompt, model, or tool/version history and recent changes
+
+Question 15
+In production observability for an LLM/agent system, which combination of telemetry is most valuable for diagnosing issues and tracking cost?
+
+A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
+
+B. Only screen resolutions of end users
+
+C. Only total lines of comments in old repositories
+
+D. Disabling all logs in production
+
+Correct Answer: A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
+
+Question 22
+Why is relying on dashboards alone without alerts/SLOs risky for detecting production degradations?
+
+A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
+
+B. Dashboards prevent servers from running
+
+C. Alerts make logs unreadable
+
+D. SLOs delete historical metrics
+
+Correct Answer: A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
+
+Question 28
+If a single customer consistently experiences failures while other customers succeed, where is a strong place to start investigating?
+
+A. Session traces, inputs, context, and state specific to the affected customer's requests
+
+B. Restarting unrelated billing batch jobs
+
+C. Deleting the evaluation suite
+
+D. Changing unrelated UI colors
+
+Correct Answer: A. Session traces, inputs, context, and state specific to the affected customer's requests
+
+Question 29
+When an agent reports a write/update succeeded but the underlying record did not change, what should be checked first?
+
+A. Tool/integration execution logs, responses, error codes, and downstream API/database behavior
+
+B. Printer toner levels
+
+C. Unused staging branches from last year
+
+D. Coffee machine status
+
+Correct Answer: A. Tool/integration execution logs, responses, error codes, and downstream API/database behavior
+
+Question 34
+Why should a team track stop reasons (such as end turn, tool use, or max tokens reached) in call telemetry?
+
+A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
+
+B. Stop reasons determine the price of electricity in data centers
+
+C. Stop reasons replace all error handling
+
+D. Stop reasons are only useful during initial brainstorming
+
+Correct Answer: A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
+
+Question 61
+For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: One customer's sessions fail consistently while every other customer's succeed
+
+A. Tool and integration logs
+
+B. Session traces for the affected requests
+
+C. The evaluation suite and its baseline
+
+D. Configuration and version history
+
+Correct Answer: B. Session traces for the affected requests
+
+Question 63
+For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: Behaviour changed sharply at a known timestamp with no application deploy
+
+A. The evaluation suite and its baseline
+
+B. Tool and integration logs
+
+C. Session traces for the affected requests
+
+D. Configuration and version history
+
+Correct Answer: D. Configuration and version history
+
+Question 71
+A team is deciding what to record for every model call so that cost and behaviour can be attributed later without storing payloads. Which TWO fields carry the most value?
+
+A. The client library version used to make the call
+
+B. Token counts broken out by cached input, uncached input, and output
+
+C. The reason the response stopped, such as normal completion, tool use, or hitting the output limit
+
+D. The length of the response in characters
+
+E. The wall-clock timestamp at which the request was submitted
+
+Correct Answer: B. Token counts broken out by cached input, uncached input, and output; C. The reason the response stopped, such as normal completion, tool use, or hitting the output limit
+
+Question 72
+For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: The agent reports that a record was updated, but the record is unchanged
+
+A. Session traces for the affected requests
+
+B. Configuration and version history
+
+C. Tool and integration logs
+
+D. The evaluation suite and its baseline
+
+Correct Answer: C. Tool and integration logs
+
+Question 77
+An assistant has eleven Grafana dashboards, and a post-incident review finds the degradation was visible on one of them for two days before anyone noticed. What is the most effective change?
+
+A. Add the dashboard link to the team's daily stand-up agenda so it is reviewed every morning
+
+B. Increase the resolution of the dashboard graphs so smaller movements are visible earlier
+
+C. Define service level objectives for the signals that matter and alert on them, keeping dashboards for diagnosis rather than detection
+
+D. Consolidate the eleven dashboards into a single overview so all signals are visible in one place
+
+Correct Answer: C. Define service level objectives for the signals that matter and alert on them, keeping dashboards for diagnosis rather than detectionF
 
 
 
