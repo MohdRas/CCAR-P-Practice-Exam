@@ -559,15 +559,17 @@ Correct Answer: B. The second, because equal value at materially lower feasibili
 
 Mnemonic #3 — The phase-boundary test (works even if you forget the mnemonic)
 Ask three questions about any activity:
-Is it a decision? → Design ✅
-Is it writing/building it? → Build
-Is it watching/responding to it live? → Operate
-Apply to option A:
-"Define architecture" → decision → design ✅
-"Choose chunking strategy" → decision → design ✅
-"Design tool interfaces" → decision → design ✅
-"Structure prompt/workflow" → decision → design ✅
-"Design evaluation" → decision → design ✅
+
+
+              Is it a decision? → Design ✅
+              Is it writing/building it? → Build
+              Is it watching/responding to it live? → Operate
+              Apply to option A:
+              "Define architecture" → decision → design ✅
+              "Choose chunking strategy" → decision → design ✅
+              "Design tool interfaces" → decision → design ✅
+              "Structure prompt/workflow" → decision → design ✅
+              "Design evaluation" → decision → design ✅
 
 
 
