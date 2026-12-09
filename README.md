@@ -264,7 +264,7 @@ D. Tool integration
 Correct Answer: C. Prompt and instructions
 
 
-Question 31
+******Question****** 31
 Which factor strongly argues against using an LLM for a task?
 
 A. Exact deterministic calculation is already solved reliably, or zero-error action is required without a practical verification mechanism
@@ -278,7 +278,7 @@ D. The system has logs
 Correct Answer: A. Exact deterministic calculation is already solved reliably, or zero-error action is required without a practical verification mechanism
 
 
-Question 45
+******Question****** 45
 When a model skips requirements or gives shallow analysis in a massive all-in-one prompt, what architectural adjustment often helps most?
 
 A. Decomposing the work into focused subtasks/stages with structured handoffs rather than cramming everything into one overloaded prompt
@@ -290,7 +290,7 @@ C. Removing evaluation checks
 D. Ignoring skipped requirements
 
 
-Question 45
+******Question****** 45
 When a model skips requirements or gives shallow analysis in a massive all-in-one prompt, what architectural adjustment often helps most?
 
 A. Decomposing the work into focused subtasks/stages with structured handoffs rather than cramming everything into one overloaded prompt
@@ -303,7 +303,7 @@ D. Ignoring skipped requirements
 
 
 
-Question 92
+******Question****** 92
 A team is running a production A/B test on a prompt change intended to make an assistant more concise. Besides the conciseness metric itself, which TWO signals should be monitored to catch harm from the change?
 
 A. The provider API's uptime during the test window
@@ -338,7 +338,7 @@ Rule: Treat each tool as a monitored dependency. Tool success rate is a user-jou
               pause_turn	        Long-running tool flow paused	    Agentic control-flow signal
 
 
-Question 15
+******Question****** 15
 In production observability for an LLM/agent system, which combination of telemetry is most valuable for diagnosing issues and tracking cost?
 
 A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
@@ -351,7 +351,7 @@ D. Disabling all logs in production
 
 Correct Answer: A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
 
-Question 22
+******Question****** 22
 Why is relying on dashboards alone without alerts/SLOs risky for detecting production degradations?
 
 A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
@@ -365,7 +365,7 @@ D. SLOs delete historical metrics
 Correct Answer: A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
 
 
-Question 6
+******Question****** 6
 A team notices that an assistant's accuracy dropped sharply after a non-code change. What should be inspected first?
 
 A. Configuration, prompt, model, or tool/version history and recent changes ======================= **HISTORY (CPMT- Configuration, Prompt, Model, Tool) & RECENT CHANGES.**
@@ -379,7 +379,7 @@ D. Browser extension lists on developer laptops
 Correct Answer: A. Configuration, prompt, model, or tool/version history and recent changes
 
 
-Question 34
+******Question****** 34
 Why should a team track stop reasons (such as end turn, tool use, or max tokens reached) in call telemetry?
 
 A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
@@ -393,7 +393,7 @@ D. Stop reasons are only useful during initial brainstorming
 Correct Answer: A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
 
 
-Question 6
+******Question****** 6
 A team notices that an assistant's accuracy dropped sharply after a non-code change. What should be inspected first?
 
 A. Configuration, prompt, model, or tool/version history and recent changes ======================= HISTORY (CPMT- Configuration, Prompt, Model, Tool) & RECENT CHANGES.
@@ -406,7 +406,7 @@ D. Browser extension lists on developer laptops
 
 Correct Answer: A. Configuration, prompt, model, or tool/version history and recent changes
 
-Question 15
+******Question****** 15
 In production observability for an LLM/agent system, which combination of telemetry is most valuable for diagnosing issues and tracking cost?
 
 A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
@@ -419,7 +419,7 @@ D. Disabling all logs in production
 
 Correct Answer: A. Session/request traces, token usage (cached, input, output), stop reasons, latency, and tool/integration outcomes
 
-Question 22
+******Question****** 22
 Why is relying on dashboards alone without alerts/SLOs risky for detecting production degradations?
 
 A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
@@ -432,7 +432,7 @@ D. SLOs delete historical metrics
 
 Correct Answer: A. Issues can go unnoticed for days if nobody happens to look at the specific dashboard panel
 
-Question 28
+******Question****** 28
 If a single customer consistently experiences failures while other customers succeed, where is a strong place to start investigating?
 
 A. Session traces, inputs, context, and state specific to the affected customer's requests
@@ -445,7 +445,7 @@ D. Changing unrelated UI colors
 
 Correct Answer: A. Session traces, inputs, context, and state specific to the affected customer's requests
 
-Question 29
+******Question****** 29
 When an agent reports a write/update succeeded but the underlying record did not change, what should be checked first?
 
 A. Tool/integration execution logs, responses, error codes, and downstream API/database behavior
@@ -458,7 +458,7 @@ D. Coffee machine status
 
 Correct Answer: A. Tool/integration execution logs, responses, error codes, and downstream API/database behavior
 
-Question 34
+******Question****** 34
 Why should a team track stop reasons (such as end turn, tool use, or max tokens reached) in call telemetry?
 
 A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
@@ -471,7 +471,7 @@ D. Stop reasons are only useful during initial brainstorming
 
 Correct Answer: A. Hitting output limits or unexpected stop reasons can explain truncated outputs, loops, or incomplete tool calls
 
-Question 61
+******Question****** 61
 For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: One customer's sessions fail consistently while every other customer's succeed
 
 A. Tool and integration logs
@@ -484,7 +484,7 @@ D. Configuration and version history
 
 Correct Answer: B. Session traces for the affected requests
 
-Question 63
+******Question****** 63
 For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: Behaviour changed sharply at a known timestamp with no application deploy
 
 A. The evaluation suite and its baseline
@@ -497,7 +497,7 @@ D. Configuration and version history
 
 Correct Answer: D. Configuration and version history
 
-Question 71
+******Question****** 71
 A team is deciding what to record for every model call so that cost and behaviour can be attributed later without storing payloads. Which TWO fields carry the most value?
 
 A. The client library version used to make the call
@@ -512,7 +512,7 @@ E. The wall-clock timestamp at which the request was submitted
 
 Correct Answer: B. Token counts broken out by cached input, uncached input, and output; C. The reason the response stopped, such as normal completion, tool use, or hitting the output limit
 
-Question 72
+******Question****** 72
 For each production symptom in an agent deployment, select the first place to look. Options may be used more than once. Symptom: The agent reports that a record was updated, but the record is unchanged
 
 A. Session traces for the affected requests
@@ -525,7 +525,7 @@ D. The evaluation suite and its baseline
 
 Correct Answer: C. Tool and integration logs
 
-Question 77
+******Question****** 77
 An assistant has eleven Grafana dashboards, and a post-incident review finds the degradation was visible on one of them for two days before anyone noticed. What is the most effective change?
 
 A. Add the dashboard link to the team's daily stand-up agenda so it is reviewed every morning
@@ -536,7 +536,21 @@ C. Define service level objectives for the signals that matter and alert on them
 
 D. Consolidate the eleven dashboards into a single overview so all signals are visible in one place
 
-Correct Answer: C. Define service level objectives for the signals that matter and alert on them, keeping dashboards for diagnosis rather than detectionF
+Correct Answer: C. Define service level objectives for the signals that matter and alert on them, keeping dashboards for diagnosis rather than detection
+
+
+********Question****** 60
+Two candidate use cases have been assessed at broadly equal annual value. The first needs data currently held by a third party under a contract that prohibits secondary use. The second needs data the company already owns and processes. Which should be sequenced first, and why?
+
+A. The first, because resolving the contractual constraint early unblocks a class of future use cases as well as this one
+
+B. The second, because equal value at materially lower feasibility risk delivers a demonstrated outcome sooner, which is what funds the harder work later
+
+C. Both in parallel, since they draw on separate data sources and will not contend for the same engineering effort
+
+D. Whichever has the more engaged executive sponsor, since sponsorship determines whether either reaches production
+
+Correct Answer: B. The second, because equal value at materially lower feasibility risk delivers a demonstrated outcome sooner, which is what funds the harder work later
 
 
 
