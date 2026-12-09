@@ -554,4 +554,31 @@ Correct Answer: B. The second, because equal value at materially lower feasibili
 
 
 
+"Architects Choose Tools, Prompts, and Evals." (Architects Choose Tools, Prompts, Evals)
+
+
+Mnemonic #3 — The phase-boundary test (works even if you forget the mnemonic)
+Ask three questions about any activity:
+Is it a decision? → Design ✅
+Is it writing/building it? → Build
+Is it watching/responding to it live? → Operate
+Apply to option A:
+"Define architecture" → decision → design ✅
+"Choose chunking strategy" → decision → design ✅
+"Design tool interfaces" → decision → design ✅
+"Structure prompt/workflow" → decision → design ✅
+"Design evaluation" → decision → design ✅
+
+
+
+              Activity	                                   Actual phase
+              Writing the code	                           Build
+              Deploying / canary rollout	                 Build/Release
+              Dashboards, alerts, incident triage	         Operate
+              Postmortems	                                 Operate
+
+
+
+
+
 
