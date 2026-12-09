@@ -922,7 +922,7 @@ An eval set was built from 200 clean, well-formed queries written by the enginee
 
 A team notices that an assistant's accuracy dropped sharply after a non-code change. What should be inspected first?
 
-* **A.** Configuration, prompt, model, or tool/version history and recent changes
+* **A.** Configuration, prompt, model, or tool/version history and recent changes ======================= HISTORY (CPMT- Configuration, Prompt, Model, Tool) & RECENT CHANGES.
 
 * **B.** Office monitor brightness settings
 
