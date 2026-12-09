@@ -278,5 +278,46 @@ D. The system has logs
 Correct Answer: A. Exact deterministic calculation is already solved reliably, or zero-error action is required without a practical verification mechanism
 
 
+Question 45
+When a model skips requirements or gives shallow analysis in a massive all-in-one prompt, what architectural adjustment often helps most?
+
+A. Decomposing the work into focused subtasks/stages with structured handoffs rather than cramming everything into one overloaded prompt
+
+B. Making the single prompt even longer and more ambiguous
+
+C. Removing evaluation checks
+
+D. Ignoring skipped requirements
+
+
+Question 45
+When a model skips requirements or gives shallow analysis in a massive all-in-one prompt, what architectural adjustment often helps most?
+
+A. Decomposing the work into focused subtasks/stages with structured handoffs rather than cramming everything into one overloaded prompt
+
+B. Making the single prompt even longer and more ambiguous
+
+C. Removing evaluation checks
+
+D. Ignoring skipped requirements
+
+
+
+Question 92
+A team is running a production A/B test on a prompt change intended to make an assistant more concise. Besides the conciseness metric itself, which TWO signals should be monitored to catch harm from the change?
+
+A. The provider API's uptime during the test window
+
+B. The rate at which conversations escalate to a human agent
+
+C. The number of distinct prompt variants the team has tried this quarter
+
+D. The guardrail and safety trip rate in each arm
+
+E. The total number of requests served across both arms
+
+Correct Answer: B. The rate at which conversations escalate to a human agent; D. The guardrail and safety trip rate in each arm
+
+
 
 
