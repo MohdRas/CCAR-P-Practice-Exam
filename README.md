@@ -1,3 +1,6 @@
+**"Low risk + high feasibility + real data = ship it first. High friction = queue it later."**
+
+
 **runbooks, eval suites, ADRs, configuration/deployment docs, and ownership to the maintaining team** - handoff
 
 Architectural Decision Records (ADRs) - **recoding of constraints and design choices**
