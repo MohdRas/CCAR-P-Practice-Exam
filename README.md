@@ -1,4 +1,7 @@
 **runbooks, evaluation suites, architectural decision records, and operational ownership to the maintaining team - handoff**
+**Runbooks, evaluation suites with run instructions, architecture decision records, and configuration/deployment docs** - handoff
+
+
 
 **Architectural Decision Records (ADRs) - recoding of constraints and design choices**
 
