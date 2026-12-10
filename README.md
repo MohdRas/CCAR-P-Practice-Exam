@@ -2,7 +2,7 @@
 
 Architectural Decision Records (ADRs) - **recoding of constraints and design choices**
 
-**project conventions/instructions and verification loops (tests, linters, builds, type checks)** - improves output quality and reduces rework**
+**project conventions/instructions and verification loops (tests, linters, builds, type checks)** - improves output quality and reduces REWORK**
 
 **discovery phase of an AI = **business goals, success metrics, data availability/permissions, risk tolerance, and error costs, CURRENT PROCESS BASELINE**
                              
