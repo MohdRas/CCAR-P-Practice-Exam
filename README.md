@@ -1,10 +1,10 @@
-**runbooks, evaluation suites, architectural decision records, configuration/deployment docs, and operational ownership to the maintaining team** - handoff
+**runbooks, eval suites, ADRs, configuration/deployment docs, and ownership to the maintaining team** - handoff
 
 Architectural Decision Records (ADRs) - **recoding of constraints and design choices**
 
 **project conventions/instructions and verification loops (tests, linters, builds, type checks)** - improves output quality and reduces rework**
 
-**discovery phase of an AI = **business goals, success metrics, data availability/permissions, risk tolerance, and error costs**
+**discovery phase of an AI = **business goals, success metrics, data availability/permissions, risk tolerance, and error costs, CURRENT PROCESS BASELINE**
                              
 **discovery phase of an AI = **workflow patterns, human-in-the-loop gates, permissions, and whether the solution is viable**
 
