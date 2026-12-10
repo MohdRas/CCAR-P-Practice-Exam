@@ -12,7 +12,7 @@ Architectural Decision Records (ADRs) - **recoding of constraints and design cho
 **discovery phase of an AI = **workflow patterns, human-in-the-loop gates, permissions, and whether the solution is viable**
 
 **design phase = **system architecture, chunking/retrieval strategies, tool interfaces, prompt/workflow structure, and evaluation design**
-				Architect chooses PTE (prompt tool and evals)
+				**Architect chooses PTE (prompt tool and evals)**
 				
 **monitoring and iteration phase - **production telemetry, error & evaluation trends**
 
