@@ -1,3 +1,18 @@
+**runbooks, evaluation suites, architectural decision records, and operational ownership to the maintaining team - handoff**
+
+**Architectural Decision Records (ADRs) - recoding of constraints and design choices**
+
+**clear project conventions/instructions and automated verification loops (tests, linters, builds, type checks) - improves output quality and reduces rework**
+
+**discovery phase of an AI = business goals, success metrics, data availability/permissions, risk tolerance, and error costs**
+
+**design phase = system architecture, chunking/retrieval strategies, tool interfaces, prompt/workflow structure, and evaluation design**
+				( Architect chooses prompt tool and evals)
+				
+**monitoring and iteration phase - production telemetry, error patterns, and evaluation trends**
+
+
+
 Q59
 A code-review agent runs every diff at the highest reasoning effort. Review quality is excellent, but p95 latency is 40 seconds and developers have started merging without waiting. Evaluation shows effort makes almost no difference on diffs under 50 lines. What is the best configuration change?
 
@@ -554,7 +569,7 @@ Correct Answer: B. The second, because equal value at materially lower feasibili
 
 
 
-"Architects Choose Tools, Prompts, and Evals." (Architects Choose Tools, Prompts, Evals)
+**"Architects Choose Tools, Prompts, and Evals." (Architects Choose Tools, Prompts, Evals)**
 
 
 Mnemonic #3 — The phase-boundary test (works even if you forget the mnemonic)
@@ -581,6 +596,17 @@ Ask three questions about any activity:
 
 
 
+Question 36
+Which activity belongs primarily to the design phase?
 
+A. Defining system architecture, chunking/retrieval strategies, tool interfaces, prompt/workflow structure, and evaluation design
+
+B. Conducting initial stakeholder discovery interviews only
+
+C. Transferring operational ownership at sign-off
+
+D. Deleting production backups
+
+Correct Answer: A. Defining system architecture, chunking/retrieval strategies, tool interfaces, prompt/workflow structure, and evaluation design
 
 
