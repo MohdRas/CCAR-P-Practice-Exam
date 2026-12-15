@@ -21,8 +21,11 @@ Architectural Decision Records (ADRs) - **recoding of constraints and design cho
 
 
 Rule: No trace ID propagation = no debuggable agent. This is the backbone.
-Rule: stop_reason distribution is a quality SLO metric, not a debug detail. end_turn rate is the healthiest single signal.
+
+Rule: **stop_reason** distribution is a **quality SLO metric**, not a debug detail. **end_turn** rate is the **healthiest single signal.**
+
 Rule: Measure TTFT and E2E separately, at p50/p95/p99, per span. One blended average hides everything.
+
 Rule: Treat each tool as a monitored dependency. Tool success rate is a user-journey SLO input, not a nice-to-have.
 
 
