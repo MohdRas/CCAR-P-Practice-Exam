@@ -19,6 +19,57 @@ Architectural Decision Records (ADRs) - **recoding of constraints and design cho
 
 
 
+
+Rule: No trace ID propagation = no debuggable agent. This is the backbone.
+Rule: stop_reason distribution is a quality SLO metric, not a debug detail. end_turn rate is the healthiest single signal.
+Rule: Measure TTFT and E2E separately, at p50/p95/p99, per span. One blended average hides everything.
+Rule: Treat each tool as a monitored dependency. Tool success rate is a user-journey SLO input, not a nice-to-have.
+
+
+
+
+              3. Stop Reasons
+              What it is: Why the model stopped generating. Standard values:
+              Stop reason	        Meaning	                          Implication
+              end_turn	          Model finished naturally	        ✅ Healthy
+              max_tokens	        Hit output limit	                ⚠️ Truncation — answer incomplete
+              tool_use	          Model wants to call a tool	      Expected in agent loops; excessive = loop
+              stop_sequence	      Hit a configured stop string	    Check if intended
+              refusal	            Model declined	                  Safety event; check guardrail correctness
+              pause_turn	        Long-running tool flow paused	    Agentic control-flow signal
+
+
+
+
+**"Architects Choose Tools, Prompts, and Evals." (Architects Choose Tools, Prompts, Evals)**
+
+
+Mnemonic #3 — The phase-boundary test (works even if you forget the mnemonic)
+Ask three questions about any activity:
+
+
+              Is it a decision? → Design ✅
+              Is it writing/building it? → Build
+              Is it watching/responding to it live? → Operate
+              Apply to option A:
+              "Define architecture" → decision → design ✅
+              "Choose chunking strategy" → decision → design ✅
+              "Design tool interfaces" → decision → design ✅
+              "Structure prompt/workflow" → decision → design ✅
+              "Design evaluation" → decision → design ✅
+
+
+
+              Activity	                                   Actual phase
+              Writing the code	                           Build
+              Deploying / canary rollout	                 Build/Release
+              Dashboards, alerts, incident triage	         Operate
+              Postmortems	                                 Operate
+
+
+
+
+
 Q59
 A code-review agent runs every diff at the highest reasoning effort. Review quality is excellent, but p95 latency is 40 seconds and developers have started merging without waiting. Evaluation shows effort makes almost no difference on diffs under 50 lines. What is the best configuration change?
 
@@ -168,6 +219,7 @@ Correct Answer: A. Organise the prompt into clearly delimited sections, with exp
 
 
 
+Q56 
 A report generator must follow a precise house style: fixed section order, defined heading names, and tables in a specific layout. Careful written instructions produce output that is close but inconsistent. What is the most effective next refinement?
 
 A. Add one or two few-shot examples showing complete, correctly formatted reports end to end
@@ -338,26 +390,6 @@ D. The guardrail and safety trip rate in each arm
 E. The total number of requests served across both arms
 
 Correct Answer: B. The rate at which conversations escalate to a human agent; D. The guardrail and safety trip rate in each arm.
-
-
-Rule: No trace ID propagation = no debuggable agent. This is the backbone.
-Rule: stop_reason distribution is a quality SLO metric, not a debug detail. end_turn rate is the healthiest single signal.
-Rule: Measure TTFT and E2E separately, at p50/p95/p99, per span. One blended average hides everything.
-Rule: Treat each tool as a monitored dependency. Tool success rate is a user-journey SLO input, not a nice-to-have.
-
-
-
-
-              3. Stop Reasons
-              What it is: Why the model stopped generating. Standard values:
-              Stop reason	        Meaning	                          Implication
-              end_turn	          Model finished naturally	        ✅ Healthy
-              max_tokens	        Hit output limit	                ⚠️ Truncation — answer incomplete
-              tool_use	          Model wants to call a tool	      Expected in agent loops; excessive = loop
-              stop_sequence	      Hit a configured stop string	    Check if intended
-              refusal	            Model declined	                  Safety event; check guardrail correctness
-              pause_turn	        Long-running tool flow paused	    Agentic control-flow signal
-
 
 ******Question****** 15
 In production observability for an LLM/agent system, which combination of telemetry is most valuable for diagnosing issues and tracking cost?
@@ -573,32 +605,6 @@ D. Whichever has the more engaged executive sponsor, since sponsorship determine
 
 Correct Answer: B. The second, because equal value at materially lower feasibility risk delivers a demonstrated outcome sooner, which is what funds the harder work later
 
-
-
-**"Architects Choose Tools, Prompts, and Evals." (Architects Choose Tools, Prompts, Evals)**
-
-
-Mnemonic #3 — The phase-boundary test (works even if you forget the mnemonic)
-Ask three questions about any activity:
-
-
-              Is it a decision? → Design ✅
-              Is it writing/building it? → Build
-              Is it watching/responding to it live? → Operate
-              Apply to option A:
-              "Define architecture" → decision → design ✅
-              "Choose chunking strategy" → decision → design ✅
-              "Design tool interfaces" → decision → design ✅
-              "Structure prompt/workflow" → decision → design ✅
-              "Design evaluation" → decision → design ✅
-
-
-
-              Activity	                                   Actual phase
-              Writing the code	                           Build
-              Deploying / canary rollout	                 Build/Release
-              Dashboards, alerts, incident triage	         Operate
-              Postmortems	                                 Operate
 
 
 
